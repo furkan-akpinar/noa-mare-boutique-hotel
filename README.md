@@ -2,9 +2,9 @@
 
 A cinematic, editorial website for a fictional boutique hotel on the island of Milos. NOA MARE is designed as a premium hospitality experience with immersive photography, oversized typography, restrained motion, and responsive compositions.
 
-## Live demo
+## Live Demo
 
-> Add the Vercel deployment URL here after publishing.
+[View Live Website](https://noa-mare-boutique-hotel.vercel.app)
 
 ## Preview
 
